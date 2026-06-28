@@ -1,0 +1,79 @@
+{
+  "brand": {
+    "name": "Mada Jack's Safari",
+    "subtitle": "Madagascar · Since 2013"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "destinations": "Destinations",
+    "tours": "Tours",
+    "reviews": "Reviews",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "WhatsApp Jack",
+    "floating": "Message Jack",
+    "email": "Send an email",
+    "call": "Call"
+  },
+  "language": {
+    "fr": "Français",
+    "en": "English",
+    "switch": "Change language"
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "a11y": {
+    "skip": "Skip to main content"
+  },
+  "footer": {
+    "tagline": "Private, tailor-made journeys across Madagascar, guided by Jack.",
+    "rights": "© 2026 Mada Jack's Safari. Built with care in Madagascar.",
+    "explore": "Explore",
+    "reach": "Reach Jack",
+    "plan": "Plan with Jack",
+    "planText": "A direct line — no agency, no call center. Jack answers personally, usually within a few hours.",
+    "startConversation": "Start a conversation"
+  },
+  "pages": {
+    "home": {
+      "overline": "Tailor-made journeys in Madagascar",
+      "title": "The Madagascar most travellers never see.",
+      "placeholder": "Technical foundation in place (Phase 1). Home page content lands in Phase 3."
+    },
+    "about": {
+      "overline": "About",
+      "title": "The man, the road, the country.",
+      "placeholder": "About page — content coming (Phase 4)."
+    },
+    "destinations": {
+      "overline": "Destinations",
+      "title": "Madagascar's finest corners.",
+      "placeholder": "Destinations page — content coming (Phase 4)."
+    },
+    "tours": {
+      "overline": "Signature journeys",
+      "title": "Starting points, yours to shape.",
+      "placeholder": "Tours page — content coming (Phase 4)."
+    },
+    "reviews": {
+      "overline": "Reviews",
+      "title": "Trusted by travellers from four continents.",
+      "placeholder": "Reviews page — content coming (Phase 4)."
+    },
+    "contact": {
+      "overline": "Contact",
+      "title": "Send Jack a message. He answers personally.",
+      "placeholder": "Contact page — content coming (Phase 4)."
+    },
+    "notFound": {
+      "overline": "Error 404",
+      "title": "This track doesn't exist.",
+      "placeholder": "The page you are looking for could not be found.",
+      "back": "Back to home"
+    }
+  }
+}

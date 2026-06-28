@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Portrait de Jack (placeholder)">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#3a2a1a"/>
+      <stop offset="1" stop-color="#16110b"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="620" cy="300" r="120" fill="#caa15f" opacity="0.18"/>
+  <!-- 4x4 evoque en arriere-plan -->
+  <g fill="#0f0c08" opacity="0.6" transform="translate(120,560)">
+    <rect x="0" y="60" width="300" height="70" rx="10"/>
+    <rect x="40" y="20" width="180" height="50" rx="8"/>
+    <circle cx="70" cy="140" r="26"/>
+    <circle cx="250" cy="140" r="26"/>
+  </g>
+  <!-- silhouette personne -->
+  <g fill="#0a0805">
+    <circle cx="400" cy="430" r="110"/>
+    <path d="M230,1000 C230,760 320,640 400,640 C480,640 570,760 570,1000 Z"/>
+  </g>
+  <text x="48" y="952" font-family="Georgia, serif" font-size="34" fill="#ffffff" opacity="0.45">Jack · Toliara</text>
+</svg>

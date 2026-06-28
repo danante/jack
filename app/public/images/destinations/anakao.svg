@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Anakao et la côte sud-ouest">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a7e9a"/>
+      <stop offset="1" stop-color="#a9d3d8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2aa0b4"/>
+      <stop offset="1" stop-color="#1b7286"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="450" fill="url(#sky)"/>
+  <circle cx="880" cy="170" r="80" fill="#fbeec2" opacity="0.85"/>
+  <rect y="430" width="1200" height="250" fill="url(#sea)"/>
+  <rect y="660" width="1200" height="140" fill="#e6d6ad"/>
+  <!-- pirogue -->
+  <g fill="#15110b" transform="translate(760,560)">
+    <path d="M0,40 C40,70 140,70 180,40 L160,58 C120,78 60,78 20,58 Z"/>
+    <path d="M90,40 L90,-40 L150,20 Z" fill="#caa15f"/>
+  </g>
+  <!-- palmier -->
+  <g fill="#14110a" transform="translate(150,470)">
+    <rect x="36" y="0" width="14" height="200"/>
+    <path d="M43,0 C10,-20 -10,-10 -24,8 M43,0 C76,-20 96,-10 110,8 M43,0 C20,-40 0,-50 -16,-58 M43,0 C66,-40 86,-50 102,-58" stroke="#14110a" stroke-width="10" fill="none"/>
+  </g>
+</svg>

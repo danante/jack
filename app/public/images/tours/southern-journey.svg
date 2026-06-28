@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Le Voyage du Sud">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b5651f"/>
+      <stop offset="0.55" stop-color="#7e3a16"/>
+      <stop offset="1" stop-color="#241208"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#s)"/>
+  <circle cx="600" cy="300" r="150" fill="#f3b35e" opacity="0.7"/>
+  <g fill="#5a2c14">
+    <path d="M0,540 L0,470 L300,470 L340,540 Z"/>
+    <path d="M860,540 L900,450 L1160,450 L1200,540 Z"/>
+  </g>
+  <path d="M380,540 L440,360 L760,360 L820,540 Z" fill="#7a3a18"/>
+  <path d="M0,540 L1200,540 L1200,800 L0,800 Z" fill="#321a0c"/>
+</svg>

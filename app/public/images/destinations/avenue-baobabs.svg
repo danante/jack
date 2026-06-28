@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Allée des Baobabs">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a4f1f"/>
+      <stop offset="0.5" stop-color="#a8632a"/>
+      <stop offset="1" stop-color="#241812"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#s)"/>
+  <circle cx="720" cy="300" r="120" fill="#f0b15a" opacity="0.8"/>
+  <path d="M0,600 C300,560 600,640 900,600 C1050,580 1150,620 1200,608 L1200,800 L0,800 Z" fill="#1a120b" opacity="0.5"/>
+  <g fill="#140d07">
+    <g transform="translate(150,360) scale(1.4)">
+      <path d="M40,200 C45,150 46,120 48,96 L52,96 C54,120 55,150 60,200 Z"/>
+      <ellipse cx="50" cy="90" rx="50" ry="13"/>
+      <path d="M50,96 L50,64 M38,92 L24,72 M62,92 L76,72" stroke="#140d07" stroke-width="4" fill="none"/>
+    </g>
+    <g transform="translate(880,400) scale(1.7)">
+      <path d="M40,200 C45,150 46,120 48,96 L52,96 C54,120 55,150 60,200 Z"/>
+      <ellipse cx="50" cy="90" rx="54" ry="14"/>
+      <path d="M50,96 L50,62 M38,92 L22,70 M62,92 L78,70" stroke="#140d07" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+  <path d="M0,700 C300,675 600,740 900,702 L1200,710 L1200,800 L0,800 Z" fill="#0e1a10"/>
+</svg>

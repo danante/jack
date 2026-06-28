@@ -1,0 +1,79 @@
+{
+  "brand": {
+    "name": "Mada Jack's Safari",
+    "subtitle": "Madagascar · Depuis 2013"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "destinations": "Destinations",
+    "tours": "Circuits",
+    "reviews": "Avis",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "WhatsApp Jack",
+    "floating": "Écrire à Jack",
+    "email": "Envoyer un email",
+    "call": "Appeler"
+  },
+  "language": {
+    "fr": "Français",
+    "en": "English",
+    "switch": "Changer de langue"
+  },
+  "menu": {
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "a11y": {
+    "skip": "Aller au contenu principal"
+  },
+  "footer": {
+    "tagline": "Voyages privés sur mesure à travers Madagascar, guidés par Jack.",
+    "rights": "© 2026 Mada Jack's Safari. Conçu avec soin à Madagascar.",
+    "explore": "Explorer",
+    "reach": "Joindre Jack",
+    "plan": "Planifier avec Jack",
+    "planText": "Une ligne directe — pas d'agence, pas de centre d'appel. Jack répond personnellement, généralement en quelques heures.",
+    "startConversation": "Démarrer la conversation"
+  },
+  "pages": {
+    "home": {
+      "overline": "Voyages sur mesure à Madagascar",
+      "title": "Le Madagascar que peu de voyageurs voient.",
+      "placeholder": "Socle technique en place (Lot 1). Le contenu de la page d'accueil arrive au Lot 3."
+    },
+    "about": {
+      "overline": "À propos",
+      "title": "L'homme, la route, le pays.",
+      "placeholder": "Page À propos — contenu à venir (Lot 4)."
+    },
+    "destinations": {
+      "overline": "Destinations",
+      "title": "Les plus beaux coins de Madagascar.",
+      "placeholder": "Page Destinations — contenu à venir (Lot 4)."
+    },
+    "tours": {
+      "overline": "Circuits signature",
+      "title": "Des points de départ, à façonner avec vous.",
+      "placeholder": "Page Circuits — contenu à venir (Lot 4)."
+    },
+    "reviews": {
+      "overline": "Avis",
+      "title": "La confiance de voyageurs des quatre continents.",
+      "placeholder": "Page Avis — contenu à venir (Lot 4)."
+    },
+    "contact": {
+      "overline": "Contact",
+      "title": "Écrivez à Jack. Il répond personnellement.",
+      "placeholder": "Page Contact — contenu à venir (Lot 4)."
+    },
+    "notFound": {
+      "overline": "Erreur 404",
+      "title": "Cette piste n'existe pas.",
+      "placeholder": "La page que vous cherchez est introuvable.",
+      "back": "Retour à l'accueil"
+    }
+  }
+}

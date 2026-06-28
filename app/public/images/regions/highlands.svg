@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Les Hautes Terres">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bb3cf"/>
+      <stop offset="1" stop-color="#d8e2cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#s)"/>
+  <circle cx="280" cy="180" r="80" fill="#fbeec2" opacity="0.8"/>
+  <!-- rizieres en terrasses -->
+  <path d="M0,470 C300,440 900,440 1200,470 L1200,520 C900,495 300,495 0,520 Z" fill="#8aa85a"/>
+  <path d="M0,540 C300,512 900,512 1200,540 L1200,595 C900,572 300,572 0,595 Z" fill="#74955025"/>
+  <path d="M0,540 C300,512 900,512 1200,540 L1200,595 C900,572 300,572 0,595 Z" fill="#749550"/>
+  <path d="M0,615 C300,590 900,590 1200,615 L1200,680 C900,660 300,660 0,680 Z" fill="#5e7d3e"/>
+  <path d="M0,700 C300,680 900,680 1200,700 L1200,800 L0,800 Z" fill="#48642f"/>
+</svg>

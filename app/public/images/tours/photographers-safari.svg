@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Safari Photographe">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9923a"/>
+      <stop offset="0.5" stop-color="#b66e2a"/>
+      <stop offset="1" stop-color="#241a10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#s)"/>
+  <circle cx="600" cy="430" r="170" fill="#f6c97a" opacity="0.85"/>
+  <path d="M0,600 C300,560 600,640 900,600 C1050,580 1150,620 1200,608 L1200,800 L0,800 Z" fill="#3a2410" opacity="0.7"/>
+  <!-- acacia -->
+  <g fill="#160e07" transform="translate(840,440)">
+    <rect x="44" y="0" width="12" height="160"/>
+    <path d="M50,0 C0,-10 -30,10 -40,40 M50,0 C100,-10 130,10 140,40" stroke="#160e07" stroke-width="10" fill="none"/>
+    <ellipse cx="50" cy="-6" rx="90" ry="22"/>
+  </g>
+  <path d="M0,700 L1200,690 L1200,800 L0,800 Z" fill="#1c1209"/>
+</svg>

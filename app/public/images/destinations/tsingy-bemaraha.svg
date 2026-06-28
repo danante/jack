@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tsingy de Bemaraha">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8aa0b0"/>
+      <stop offset="1" stop-color="#2a2c2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#s)"/>
+  <circle cx="300" cy="220" r="90" fill="#e8edf0" opacity="0.5"/>
+  <g fill="#56524a">
+    <path d="M0,520 L60,360 L120,520 L180,300 L240,520 L300,380 L360,520 L430,260 L500,520 L560,360 L620,520 L690,300 L760,520 L820,360 L900,520 L960,300 L1030,520 L1100,360 L1160,520 L1200,420 L1200,800 L0,800 Z"/>
+  </g>
+  <g fill="#37352e">
+    <path d="M0,600 L80,470 L160,600 L260,440 L360,600 L470,470 L580,600 L690,450 L800,600 L910,470 L1020,600 L1120,470 L1200,560 L1200,800 L0,800 Z"/>
+  </g>
+</svg>

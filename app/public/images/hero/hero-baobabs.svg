@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Allée des baobabs au coucher du soleil">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a4a1e"/>
+      <stop offset="0.45" stop-color="#995a25"/>
+      <stop offset="1" stop-color="#241812"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.62" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#f2c069"/>
+      <stop offset="1" stop-color="#f2c069" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1000" cy="420" r="150" fill="#f0b15a" opacity="0.85"/>
+  <rect width="1600" height="1000" fill="url(#sun)"/>
+  <path d="M0,720 C300,680 600,760 900,720 C1150,688 1400,760 1600,728 L1600,1000 L0,1000 Z" fill="#1a120b" opacity="0.55"/>
+  <g fill="#140d07">
+    <g transform="translate(180,470) scale(1.5)">
+      <path d="M40,200 C45,150 46,120 48,96 L52,96 C54,120 55,150 60,200 Z"/>
+      <ellipse cx="50" cy="90" rx="48" ry="13"/>
+      <path d="M50,96 L50,66 M38,92 L24,72 M62,92 L76,72" stroke="#140d07" stroke-width="4" fill="none"/>
+    </g>
+    <g transform="translate(1180,520) scale(1.9)">
+      <path d="M40,200 C45,150 46,120 48,96 L52,96 C54,120 55,150 60,200 Z"/>
+      <ellipse cx="50" cy="90" rx="52" ry="14"/>
+      <path d="M50,96 L50,64 M38,92 L22,70 M62,92 L78,70" stroke="#140d07" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+  <path d="M0,860 C300,830 600,900 900,862 C1150,832 1400,895 1600,866 L1600,1000 L0,1000 Z" fill="#0e1a10"/>
+</svg>

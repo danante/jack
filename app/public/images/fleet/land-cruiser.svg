@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Land Cruiser 4x4 sur piste (placeholder)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c79a5a"/>
+      <stop offset="1" stop-color="#2a1d10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="900" cy="240" r="110" fill="#f0c277" opacity="0.6"/>
+  <path d="M0,560 C250,520 520,600 760,560 C960,528 1100,590 1200,565 L1200,800 L0,800 Z" fill="#7a3f1c" opacity="0.6"/>
+  <path d="M0,650 C260,625 520,700 760,655 L1200,665 L1200,800 L0,800 Z" fill="#46210f"/>
+  <!-- 4x4 silhouette -->
+  <g fill="#120c07" transform="translate(440,470)">
+    <rect x="0" y="70" width="330" height="80" rx="12"/>
+    <rect x="50" y="20" width="200" height="60" rx="10"/>
+    <rect x="70" y="30" width="70" height="44" rx="6" fill="#c79a5a" opacity="0.5"/>
+    <rect x="160" y="30" width="70" height="44" rx="6" fill="#c79a5a" opacity="0.5"/>
+    <circle cx="80" cy="160" r="30"/>
+    <circle cx="270" cy="160" r="30"/>
+  </g>
+  <text x="48" y="752" font-family="Georgia, serif" font-size="32" fill="#ffffff" opacity="0.5">Owner-driven Land Cruiser 4x4</text>
+</svg>
